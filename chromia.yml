@@ -1,0 +1,10 @@
+blockchains:
+  chromia_hello_world:
+    module: main
+compile:
+  rellVersion: 0.14.5
+database:
+  schema: schema_chromia_hello_world
+test:
+  modules:
+    - test
